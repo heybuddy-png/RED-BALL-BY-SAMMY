@@ -1,0 +1,6 @@
+{
+  "name": "Red Ball Bounce",
+  "description": "A polished 2D platformer game inspired by Red Ball with smooth physics, moving platforms, spikes, sound effects, and 4 handcrafted levels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
